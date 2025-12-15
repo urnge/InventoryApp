@@ -1,0 +1,21 @@
+name,price,quantity,type,warranty,expiryDate
+notebook,2.50,10,generic,N/A,N/A
+pencil,0.50,50,generic,N/A,N/A
+chair,25.00,5,generic,N/A,N/A
+lamp,15.75,8,generic,N/A,N/A
+mug,4.20,12,generic,N/A,N/A
+laptop,799.99,3,electronic,24,N/A
+tablet,299.99,7,electronic,12,N/A
+smartwatch,149.99,10,electronic,18,N/A
+headphones,59.99,15,electronic,12,N/A
+bluetooth speaker,89.50,6,electronic,12,N/A
+bread,2.99,20,food,N/A,2025-11-15
+milk,1.99,15,food,N/A,2025-10-20
+eggs,3.49,30,food,N/A,2025-11-05
+cheese,5.99,12,food,N/A,2026-01-10
+yogurt,0.99,25,food,N/A,2025-10-15
+apple,0.80,40,food,N/A,2025-12-31
+banana,0.50,35,food,N/A,2025-10-18
+chicken breast,7.25,10,food,N/A,2025-10-25
+rice,12.00,8,food,N/A,2026-05-01
+pasta,3.75,18,food,N/A,2026-03-30

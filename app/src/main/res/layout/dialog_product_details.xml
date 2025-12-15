@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- layout for a dialog popup window that will display the searched product information and allow editing or deleting of the product-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:elevation="8dp">
+
+    <!-- EditText fields that display the searched product information -->
+    <TextView 
+        android:id="@+id/tvSearchProductName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Product Name"
+        android:textStyle="bold"
+        android:textSize="20sp"/>
+    
+    <EditText
+        android:id="@+id/etSearchProductName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints="none"
+        android:minHeight="56dp"
+        android:padding="12dp"
+        android:inputType="text"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvSearchProductName"/>
+
+    <TextView
+        android:id="@+id/tvSearchProductType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Product Type"
+        android:textStyle="bold"
+        android:textSize="20sp"/>
+
+    <!-- radio group for product type -->
+    <RadioGroup
+        android:id="@+id/rgSearchProductType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbSearchProductTypeGeneric"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Generic"/>
+
+        <RadioButton
+            android:id="@+id/rbSearchProductTypeElectronic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Electronic"/>
+
+        <RadioButton
+            android:id="@+id/rbSearchProductTypeFood"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Food"/>
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/tvSearchProductPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Price"
+        android:textStyle="bold"
+        android:textSize="20sp"/>
+
+    <EditText
+        android:id="@+id/etSearchProductPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints="none"
+        android:minHeight="56dp"
+        android:padding="12dp"
+        android:inputType="text"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvSearchProductPrice"/>
+
+    <TextView
+        android:id="@+id/tvSearchProductQuantity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quantity"
+        android:textStyle="bold"
+        android:textSize="20sp"/>
+
+    <EditText
+        android:id="@+id/etSearchProductQuantity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints="none"
+        android:minHeight="56dp"
+        android:padding="12dp"
+        android:inputType="text"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvSearchProductQuantity"/>
+
+    <TextView
+        android:id="@+id/tvSearchProductWarranty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Warranty Period"
+        android:textStyle="bold"
+        android:textSize="20sp"/>
+
+    <EditText
+        android:id="@+id/etSearchProductWarranty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints="none"
+        android:minHeight="56dp"
+        android:padding="12dp"
+        android:inputType="text"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvSearchProductWarranty"/>
+
+    <!-- EditTexts for expiry date -->
+    <TextView
+        android:id="@+id/tvSearchProductExpiry"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Expiration Date"
+        android:textStyle="bold"
+        android:textSize="20sp"/>
+
+    <LinearLayout
+        android:id="@+id/llSearchProductExpiry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp">
+
+        <EditText
+            android:id="@+id/etSearchProductExpiryMonth"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:autofillHints="none"
+            android:hint="MM"
+            android:inputType="number"
+            android:minHeight="56dp"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/etSearchProductExpiryDay"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:autofillHints="none"
+            android:hint="DD"
+            android:inputType="number"
+            android:minHeight="56dp"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/etSearchProductExpiryYear"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:autofillHints="none"
+            android:hint="YYYY"
+            android:inputType="number"
+            android:minHeight="56dp"
+            android:padding="12dp" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingTop="?attr/actionBarSize">
+
+    <!-- title textview -->
+    <TextView
+        android:id="@+id/tvItemDetailsTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Item Details"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- textview describing this screen -->
+    <TextView
+        android:id="@+id/tvItemDetailsDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Search for an item, or add an item to the inventory"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvItemDetailsTitle" />
+
+    <!-- EditText input field for searching a product -->
+    <EditText
+        android:id="@+id/etSearchProduct"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:autofillHints="none"
+        android:minHeight="56dp"
+        android:padding="12dp"
+        android:inputType="text"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:hint="e.g.: pencil"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvItemDetailsDescription" />
+
+    <!-- button to search for a product -->
+    <Button
+        android:id="@+id/btnSearchProduct"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="search"
+        app:layout_constraintStart_toStartOf="@+id/etSearchProduct"
+        app:layout_constraintTop_toBottomOf="@+id/etSearchProduct" />
+
+    <!-- button for adding a new product -->
+    <Button
+        android:id="@+id/btnAddProduct"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="add"
+        app:layout_constraintStart_toStartOf="@+id/btnSearchProduct"
+        app:layout_constraintTop_toBottomOf="@+id/btnSearchProduct" />
+
+    <!-- button for going back to the previous screen -->
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Back"
+        app:layout_constraintStart_toStartOf="@+id/btnAddProduct"
+        app:layout_constraintTop_toBottomOf="@+id/btnAddProduct" />
+
+    <!-- add a floating action button and constrain it to the bottom right corner -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabDetailsHelp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:src="@android:drawable/ic_menu_help"
+        app:tint="@android:color/white"
+        android:contentDescription="Help" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
